@@ -1,5 +1,9 @@
 News
 ====
+1.6.0
+* Release date: 9-Dec-2026
+* Fix hung mounts blocking collectd
+
 1.5.0
 * Release date: 9-Dec-2026
 * New option SkipUnmounted to only probe repositories that are already mounted
